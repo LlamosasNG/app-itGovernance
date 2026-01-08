@@ -1,5 +1,4 @@
 import {
-  BeakerIcon,
   BookmarkIcon,
   DocumentTextIcon,
   HomeIcon,
@@ -17,8 +16,8 @@ export default function AppLayout() {
 
   const navItems = [
     { path: '/', label: 'Inicio', icon: HomeIcon },
-    { path: '/tasks', label: 'Tareas', icon: DocumentTextIcon },
-    { path: '/practices', label: 'Prácticas', icon: BeakerIcon },
+    { path: '/tasks', label: 'Actividades', icon: DocumentTextIcon },
+    //{ path: '/practices', label: 'Prácticas', icon: BeakerIcon },
     { path: '/project', label: 'Proyecto Final', icon: BookmarkIcon },
   ]
 
@@ -138,7 +137,7 @@ export default function AppLayout() {
               </h3>
               <div className="space-y-2">
                 <div className="flex justify-between text-sm">
-                  <span className="text-slate-600">Tareas</span>
+                  <span className="text-slate-600">Actividades</span>
                   <span className="font-bold text-blue-600">
                     {stats.completed}/{stats.total}
                   </span>
@@ -180,7 +179,7 @@ export default function AppLayout() {
               </p>
               <p className="text-xs text-slate-500 mt-1">Semestre 2026-1</p>
             </div>
-            <div className="flex items-center space-x-6 text-sm text-slate-600">
+            {/* <div className="flex items-center space-x-6 text-sm text-slate-600">
               <a href="#" className="hover:text-blue-600 transition-colors">
                 Documentación
               </a>
@@ -190,7 +189,7 @@ export default function AppLayout() {
               <a href="#" className="hover:text-blue-600 transition-colors">
                 Contacto
               </a>
-            </div>
+            </div> */}
           </div>
         </div>
       </footer>

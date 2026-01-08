@@ -10,12 +10,13 @@ export const tasksData: Task[] = [
     week: 4,
     status: 'completed',
     dueDate: '17 Sep 2025',
+    documentUrl: '/documents/tasks/cuadro-comparativo.pdf',
     tags: ['Investigación', 'Gobierno Corporativo', 'Gobierno de IT'],
   },
   {
     id: 2,
     title: 'Principio 1 de COBIT',
-    description: `Desarrollo de los siguientes puntos, enfocados a la empresa #name-empresa:
+    description: `Desarrollo de los siguientes puntos, enfocados a la empresa Marti:
     • Identificar partes interesadas
     • Identificar 3 necesidades de cada parte interesada
     • Proponer estrategias para solventar las necesidades detectadas`,
@@ -23,6 +24,7 @@ export const tasksData: Task[] = [
     week: 4,
     status: 'completed',
     dueDate: '19 Sep 2025',
+    documentUrl: '/documents/tasks/actividad-principio1.pdf',
     tags: ['COBIT', 'Principio 1', 'Partes Interesadas'],
   },
   {
@@ -40,6 +42,7 @@ export const tasksData: Task[] = [
     week: 6,
     status: 'completed',
     dueDate: '1 Oct 2025',
+    documentUrl: '/documents/tasks/balanced-scorecard.pdf',
     tags: ['Balanced Scorecard', 'Estrategia', 'Ciberseguridad'],
   },
   {
@@ -51,6 +54,7 @@ export const tasksData: Task[] = [
     week: 7,
     status: 'completed',
     dueDate: '7 Oct 2025',
+    documentUrl: '/documents/tasks/caso-negocio.pdf',
     tags: ['Caso de Negocio', 'Ciberseguridad'],
   },
   {
@@ -68,24 +72,20 @@ export const tasksData: Task[] = [
     week: 12,
     status: 'completed',
     dueDate: '10 Nov 2025',
+    documentUrl: '/documents/tasks/organizador-grafico-ng.pdf',
     tags: ['Organizador Gráfico', 'Información', 'Sistemas de Información'],
   },
   {
     id: 6,
-    title: 'Organizador Gráfico de Daniel Rivera',
-    description: `Desarrollo de un organizador gráfico, que contiene los siguientes elementos:
-    • Definición de información
-    • Tipos de información
-    • Características de la información
-    • Definición de sistemas de información
-    • Tipos de sistemas de información
-    • Referencias
+    title: 'Práctica Niveles de Servicio',
+    description: `Desarrollo de la práctica de niveles de servicio.
     `,
     module: 'Departamental 2',
     week: 12,
     status: 'completed',
-    dueDate: '10 Nov 2025',
-    tags: ['Organizador Gráfico', 'Información', 'Sistemas de Información'],
+    dueDate: '12 Nov 2025',
+    documentUrl: '/documents/tasks/practica-niveles-servicio.pdf',
+    tags: ['Niveles de Servicio'],
   },
   {
     id: 7,
@@ -100,13 +100,14 @@ export const tasksData: Task[] = [
   },
   {
     id: 8,
-    title: 'Infografía sobre las TICs de Daniel Rivera',
-    description: `Desarrollo de una infografía sobre la historia de las TIC's, desde su origen hasta la actualidad`,
+    title: 'Práctica de Disponibilidad',
+    description: `Desarrollo de la práctica de disponibilidad.`,
     module: 'Departamental 2',
-    week: 12,
+    week: 13,
     status: 'completed',
-    dueDate: '10 Nov 2025',
-    tags: ['Infografía', 'Historia', 'TICs'],
+    dueDate: '14 Nov 2025',
+    documentUrl: '/documents/tasks/practica-disponibilidad.pdf',
+    tags: ['Disponibilidad'],
   },
   {
     id: 9,
@@ -116,6 +117,7 @@ export const tasksData: Task[] = [
     week: 13,
     status: 'completed',
     dueDate: '23 Nov 2025',
+    documentUrl: '/documents/tasks/cedula-servicio.pdf',
     tags: ['Cédula de Servicio', 'Ciberseguridad'],
   },
   {
@@ -126,6 +128,7 @@ export const tasksData: Task[] = [
     week: 15,
     status: 'completed',
     dueDate: '3 Dic 2025',
+    documentUrl: '/documents/tasks/estudio-factibilidad.pdf',
     tags: ['Estudio de Factibilidad', 'Ciberseguridad'],
   },
   {

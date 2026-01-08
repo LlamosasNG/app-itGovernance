@@ -28,9 +28,16 @@ export default function DashboardView() {
         </div>
         <p className="text-slate-700 leading-relaxed">
           Este portafolio documenta el trabajo y aprendizaje durante el curso de
-          IT Governance. Aquí encontrarás todas las tareas, proyectos e
-          investigaciones realizadas a lo largo del semestre.
+          IT Governance. Aquí encontrarás todas las actividades, prácticas y
+          proyecto final implementado a lo largo del semestre.
         </p>
+        <p className="text-slate-700 leading-relaxed font-bold">
+          Integrantes del equipo:
+        </p>
+        <ul className="list-disc list-inside text-slate-700 ml-6">
+          <li>Gonzalez Llamosas Noe Ramses</li>
+          <li>Rivera Mora Daniel</li>
+        </ul>
       </div>
 
       {/* Quick Stats Grid */}
@@ -38,7 +45,7 @@ export default function DashboardView() {
         {/* Tareas Completadas */}
         <div className="bg-white rounded-xl shadow-md p-6 border border-slate-200 hover:shadow-lg transition-shadow">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-lg font-bold text-slate-800">Tareas</h3>
+            <h3 className="text-lg font-bold text-slate-800">Actividades</h3>
             <DocumentCheckIcon className="w-10 h-10 text-blue-600" />
           </div>
           <p className="text-3xl font-bold text-blue-600">
@@ -62,7 +69,7 @@ export default function DashboardView() {
           <p className="text-3xl font-bold text-yellow-600">
             {stats.inProgress}
           </p>
-          <p className="text-sm text-slate-500 mt-2">Tareas activas</p>
+          <p className="text-sm text-slate-500 mt-2">Actividades activas</p>
           <div className="w-full bg-slate-200 rounded-full h-2 mt-3">
             <div
               className="bg-linear-to-r from-yellow-500 to-orange-500 h-2 rounded-full transition-all duration-500"
@@ -91,7 +98,7 @@ export default function DashboardView() {
       {/* Recent Activity */}
       <div className="bg-white rounded-2xl shadow-lg p-8 border border-slate-200">
         <h2 className="text-2xl font-bold text-slate-800 mb-6">
-          Tareas Completadas Recientes
+          Actividades Completadas Recientes
         </h2>
         {recentTasks.length > 0 ? (
           <div className="space-y-4">
